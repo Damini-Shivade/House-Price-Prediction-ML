@@ -56,7 +56,7 @@ cd House-Price-Prediction-ML
 ### 3. Install dependencies
 pip install pandas scikit-learn 
 
-4. Run the Python file
+### 4. Run the Python file
 python house_price_prediction.py
 
 
