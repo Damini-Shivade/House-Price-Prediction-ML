@@ -1,7 +1,7 @@
 # 🏠 House Price Prediction using Machine Learning
 
 ## 📌 Project Overview
-This project uses Machine Learning to predict house prices based on different features such as square footage, number of bedrooms, house age, and location.
+This project uses beginner-level Machine Learning to predict house prices based on different features such as square footage, number of bedrooms, house age, and location.
 
 A Linear Regression algorithm from Scikit-learn is used to train the model and generate house price predictions.
 
@@ -67,4 +67,3 @@ python house_price_prediction.py
 - Encoding categorical variables.
 - Feature scaling.
 - Training and evaluating a Linear Regression model.
-
